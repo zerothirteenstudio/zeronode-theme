@@ -5,7 +5,7 @@
 
 # Zeronode
 
-Zeronode is a theme for [Obsidian](https://obsidian.md), made by Zerothirteen Studio for working in a vault all day: reading long notes, following tasks and finding your way round. It comes in dark and light, and it works on a desktop, an iPad and a phone.
+Zeronode is a theme for [Obsidian](https://obsidian.md), made by Zerothirteen Studio for working in a vault all day: reading long notes, following tasks and finding your way round. It comes in dark and light, for a desktop, an iPad and a phone.
 
 ![The whole window in dark: the file list, a note with its properties, a callout and a table, and the outline](images/window-dark.png)
 
@@ -115,16 +115,15 @@ The theme styles the task list, the board, the agenda and the calendar of the [T
 ## What you need
 
 - Obsidian 1.9.0 or later.
+- Zeronode is used on a Mac and an iPad. It has not been tested on Windows, Linux, Android or an iPhone yet, so if something looks wrong there, please open an issue.
 - Optional: TaskNotes 5 for the task views, Obsidian Git for the source control colours, and Style Settings for the graph's legend.
 - **Fonts.** The theme uses Neue Haas Grotesk (a commercial typeface) when it is installed, and Helvetica Neue on Apple devices. Everywhere else it uses Inter, which is packed inside the theme, so nothing is downloaded and there is nothing to install. The packed copy covers Latin, Greek, Cyrillic and Vietnamese; other alphabets show in the device's own font. Code uses Fira Code when it is installed, and the system's mono face when it is not. A font you choose under Settings → Appearance → Font replaces these.
 
 ## Install
 
-From Obsidian: open Settings → Appearance, select Manage beside Themes, search for Zeronode, then select Install and use.
+Zeronode is not in Obsidian's own list of themes yet, so install it by hand:
 
-By hand, if it is not listed there or your device is offline:
-
-1. Download `manifest.json` and `theme.css` from the [latest release](https://github.com/zerothirteenstudio/zeronode-theme/releases/latest).
+1. Download [`manifest.json`](manifest.json) and [`theme.css`](theme.css) from this repository.
 2. In your vault, create the folder `.obsidian/themes/Zeronode/` and put both files in it.
 3. In Obsidian, open Settings → Appearance and pick Zeronode under Themes.
 
@@ -144,7 +143,7 @@ Colour groups are an Obsidian setting, kept in each vault and on each device, so
 | White | `#f1f2f6` |
 | Grey | `#9a9aa4` |
 
-To show what each colour means, install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin, open its settings, and under Zeronode switch on **Graph legend** and type a name beside each colour you use. A colour without a name is left out. In a name, use a curly apostrophe (’): the plugin cannot take a straight one.
+To show what each colour means, install the [Style Settings](https://github.com/community-archive/obsidian-style-settings) plugin, open its settings, and under Zeronode switch on **Graph legend** and type a name beside each colour you use. A colour without a name is left out. In a name, use a curly apostrophe (’): the plugin cannot take a straight one.
 
 Change graph settings with only one graph tab open. Every open graph tab keeps its own copy of the settings and saves the whole copy, so an older tab can overwrite what you just entered.
 
